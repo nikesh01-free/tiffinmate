@@ -1,0 +1,52 @@
+import '../../models/complaint_model.dart';
+
+final List<ComplaintModel> mockAdminComplaints = [
+  ComplaintModel(
+    id: 'comp_001',
+    userName: 'Rahul Verma',
+    providerName: 'Shreeji Tiffin Service',
+    orderId: 'ord_101',
+    title: 'Late Delivery',
+    message: 'The food was delivered 45 minutes late today.',
+    status: ComplaintStatus.open,
+    createdAt: DateTime.now().subtract(const Duration(hours: 3)),
+  ),
+  ComplaintModel(
+    id: 'comp_002',
+    userName: 'Anjali Gupta',
+    providerName: 'Jain Bhojan Center',
+    orderId: 'ord_102',
+    title: 'Spicy Food',
+    message: 'The food was too spicy even after requesting mild.',
+    status: ComplaintStatus.inReview,
+    createdAt: DateTime.now().subtract(const Duration(days: 1)),
+  ),
+  ComplaintModel(
+    id: 'comp_003',
+    userName: 'Vikash Singh',
+    providerName: 'Patel Tiffin House',
+    orderId: 'ord_103',
+    title: 'Quality Issue',
+    message: 'The chapati was cold and hard.',
+    status: ComplaintStatus.resolved,
+    createdAt: DateTime.now().subtract(const Duration(days: 2)),
+  ),
+  ComplaintModel(
+    id: 'comp_004',
+    userName: 'Sonia Malhotra',
+    providerName: 'Shreeji Tiffin Service',
+    orderId: 'ord_104',
+    title: 'Refund Request',
+    message: 'Provider rejected my order but money not refunded yet.',
+    status: ComplaintStatus.open,
+    createdAt: DateTime.now().subtract(const Duration(hours: 1)),
+  ),
+  ComplaintModel(
+    id: 'comp_005',
+    userName: 'Rahul Verma',
+    title: 'App Bug',
+    message: 'The app crashes when I try to update my profile.',
+    status: ComplaintStatus.closed,
+    createdAt: DateTime.now().subtract(const Duration(days: 5)),
+  ),
+];
